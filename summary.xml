@@ -4,8 +4,236 @@
   <link href="https://github.com/tenki/afo" rel="alternate"/>
   <link href="https://github.com/tenki/afo" rel="self"/>
   <id>https://github.com/tenki/afo</id>
-  <updated>2026-12-01T09:21:03.455Z</updated>
+  <updated>2026-12-03T20:30:32.337Z</updated>
   <subtitle>Automatic summaries generated from Feeds.opml sources.</subtitle>
+  <entry>
+    <title>AFO AI Feed Digest - December 3, 2026</title>
+    <link href="https://github.com/tenki/afo" rel="alternate"/>
+    <id>daily-digest-2026-12-03</id>
+    <updated>2026-12-03T20:30:32.337Z</updated>
+    <published>2026-12-03T20:30:32.337Z</published>
+    <author>
+      <name>AFO Feed Digest</name>
+    </author>
+    <summary>14 articles from 8 feeds</summary>
+    <content type="html">&lt;div style=&quot;font-family: -apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px;&quot;&gt;
+&lt;h1 style=&quot;border-bottom: 2px solid #333; padding-bottom: 10px; color: #222;&quot;&gt;📰 Daily Digest - December 3, 2026&lt;/h1&gt;
+
+&lt;div style=&quot;margin-bottom: 20px; padding: 15px; background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ec 100%); border-radius: 8px;&quot;&gt;
+  &lt;h2 style=&quot;margin: 0 0 10px 0; color: #333; font-size: 1.1em;&quot;&gt;📊 2026 Progress&lt;/h2&gt;
+  &lt;div style=&quot;text-align: center;&quot;&gt;
+  &lt;!-- SVG Progress Bar --&gt;
+  &lt;div style=&quot;margin: 10px 0;&quot;&gt;
+    &lt;svg width=&quot;100%&quot; height=&quot;28&quot; viewBox=&quot;0 0 400 28&quot; style=&quot;max-width: 400px;&quot;&gt;
+  &lt;!-- Background --&gt;
+  &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;400&quot; height=&quot;28&quot; rx=&quot;12&quot; ry=&quot;12&quot; fill=&quot;#e8eaed&quot; /&gt;
+  
+  &lt;!-- Progress fill --&gt;
+  &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;369.3150684931507&quot; height=&quot;28&quot; rx=&quot;12&quot; ry=&quot;12&quot; fill=&quot;#ea4335&quot; /&gt;
+  
+  &lt;!-- Percentage text (centered) --&gt;
+  
+  &lt;text x=&quot;200&quot; y=&quot;15&quot; text-anchor=&quot;middle&quot; dominant-baseline=&quot;middle&quot; 
+        font-family=&quot;-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, sans-serif&quot; 
+        font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#fff&quot;&gt;
+    92.3%
+  &lt;/text&gt;
+&lt;/svg&gt;
+  &lt;/div&gt;
+  
+  &lt;!-- Stats --&gt;
+  &lt;div style=&quot;display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px; margin-top: 15px;&quot;&gt;
+    &lt;div style=&quot;text-align: center;&quot;&gt;
+      &lt;div style=&quot;font-size: 1.5em; font-weight: bold; color: #333;&quot;&gt;337&lt;/div&gt;
+      &lt;div style=&quot;font-size: 0.8em; color: #666;&quot;&gt;Day of 2026&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;text-align: center;&quot;&gt;
+      &lt;div style=&quot;font-size: 1.5em; font-weight: bold; color: #333;&quot;&gt;28&lt;/div&gt;
+      &lt;div style=&quot;font-size: 0.8em; color: #666;&quot;&gt;Days Left&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;text-align: center;&quot;&gt;
+      &lt;div style=&quot;font-size: 1.5em; font-weight: bold; color: #333;&quot;&gt;Q4&lt;/div&gt;
+      &lt;div style=&quot;font-size: 0.8em; color: #666;&quot;&gt;Quarter&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;text-align: center;&quot;&gt;
+      &lt;div style=&quot;font-size: 1.5em; font-weight: bold; color: #333;&quot;&gt;48&lt;/div&gt;
+      &lt;div style=&quot;font-size: 0.8em; color: #666;&quot;&gt;Weeks Passed&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  
+  &lt;!-- Text fallback (hidden by default, shown if SVG fails) --&gt;
+  &lt;noscript&gt;
+    &lt;pre style=&quot;font-family: monospace; margin: 10px 0;&quot;&gt;████████████████████████████░░ 92.3%&lt;/pre&gt;
+  &lt;/noscript&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
+&lt;p style=&quot;color: #666; margin-bottom: 20px;&quot;&gt;Found &lt;strong&gt;14&lt;/strong&gt; articles from &lt;strong&gt;8&lt;/strong&gt; feeds&lt;/p&gt;
+&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
+&lt;h2 style=&quot;color: #444; margin: 16px 0;&quot;&gt;📰 Adactio &lt;span style=&quot;color: #888; font-size: 0.8em; font-weight: normal;&quot;&gt;(5 articles)&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://diseasescuredbyai.com/&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;Number of Diseases Cured by AI&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 AI研发的抗IPF药物Rentosertib正式进入Phase III临床试验。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文介绍了Insilico Medicine开发的Rentosertib，这是一种用于治疗特发性肺纤维化（idiopathic pulmonary fibrosis, IPF）的创新药物。它是目前进展最快的AI研发药物，由AI同时发现靶点TNIK和分子。早期的Phase IIa临床试验显示了积极的肺功能信号，而大规模的Phase III临床试验已于2026年9月启动。尽管IPF目前尚无治愈方法，该药的推进标志着AI在药物研发领域取得了重要突破。&lt;/p&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://krillion.io/&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;Krillion · the daily dive&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 个人网站的导览及外部链接提示&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文包含几个零散的外部链接和导航提示，包括Merch的服装与帽子购买页面、由作者弟弟开发的Word association游戏Chainle，以及一个向下的滚动提示，整体呈现为一个个人网站的简短导览。&lt;/p&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://quirksmode.org/quirksblog/2026/1203-ai-wysiwyg.html&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;AI as a wysiwyg - QuirksBlog&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 AI vibe-coding犹如昔日wysiwyg，虽有瑕疵却是互联网早期的重演与良机。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文探讨了AI在网站开发中的应用及其对程序员的影响。作者通过对比早期的wysiwyg编辑器与当前的AI vibe-coding现象，指出AI赋能非技术人员低成本建站虽然带来了代码不规范等问题，但这与互联网早期的野蛮生长类似。作者认为AI并非全是坏事，它既能加速内容创作，也可能引导新人群走向专业开发，最终为行业带来新的转机。&lt;/p&gt;
+&lt;details style=&quot;margin: 8px 0;&quot;&gt;
+&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (4 sections)&lt;/summary&gt;
+&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;文章由关于AI的思考切入，指出非技术人员正通过AI创作大量网站，这让人联想到早期的互联网生态。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;作者认为当前的AI vibe-coders类似于过去的wysiwyg编辑器用户，虽然代码存在种种瑕疵，但速度快且成本低。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;部分新手在尝试手动修改AI生成的代码后，可能会逐渐成长为专业的前端开发人员。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;尽管AI对程序员造成了冲击，但它也是一股向善的力量，未来将为人类带来新的机遇与发展。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://tinysfo.com/&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;Tiny SFO&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 欢迎访问Tiny SFO的服务菜单。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文是一篇简短的欢迎页面或导航信息，提到了Tiny SFO和Menu等关键词，主要用于引导用户了解或访问特定服务。&lt;/p&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://conffab.com/presentation/long-term-performance/?gl=VwSa2U9l5ZM0&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;Long-term performance – Conffab&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 从爱尔兰音乐的传承与延迟切入探讨Web设计与技术演进。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文记录了Jeremy Keith在某次技术大会上的闭幕演讲。演讲从爱尔兰传统音乐的口耳相传、技术（如乐谱和录音）对传统的影响切入，巧妙地将音乐传播中的“延迟”问题与Web开发和网络技术的演进联系起来。作者语言风格幽默且富有启发性，通过音乐与技术的跨界类比，探讨了网页设计中关于弹性架构、标准和用户体验的深刻洞察。&lt;/p&gt;
+&lt;details style=&quot;margin: 8px 0;&quot;&gt;
+&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (9 sections)&lt;/summary&gt;
+&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;文章开场介绍了Conffab Pro的录播与直播内容，随后主讲人Jason引出Jeremy Keith，讲述了2009年在Boston参加An Event Apart会议时通过HTML5结缘的故事，赞赏了Keith对社区的无私奉献与启发。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;Keith登台幽默开场，随后将话题转向他的家乡爱尔兰及其丰富的传统音乐文化，重点探讨了主要是指器乐舞蹈音乐的传统爱尔兰音乐。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;他指出传统爱尔兰音乐是一种通过口耳相传的口头传统，音乐在代际传递中自然产生各种变体，而这也是该传统的核心特征而非缺陷。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;技术对传统音乐的传播产生了深远影响，例如19世纪弗朗西斯·奥尼尔（Francis O&amp;#039;Neill）收集整理的印刷乐谱帮助爱尔兰移民保存并延续了音乐传统。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;20世纪留声机和录音技术的出现，让海外爱尔兰乐手的演奏得以录制成唱片并回流到爱尔兰本土，进一步反哺和影响了音乐传统的演变。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;爱尔兰音乐的表演场景也发生了变化，从过去农村的乡村舞会演变为如今主要在城市酒吧（如阿姆斯特丹的Mulligans）举办的音乐会友聚会（session）。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;Keith解释了爱尔兰音乐聚会（session）的本质并非单纯的演出或即兴即兴演奏，而是一种舒适温馨、近距离交流的传统爱尔兰音乐会形式。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;当聚会规模变大时，乐手之间距离拉开会导致难以合拍，从而引出了物理空间与声学上的“延迟（latency）”问题。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;延迟问题不仅存在于爱尔兰音乐中，交响乐队需要指挥家来解决延迟，而大型体育场摇滚演唱会上画面与声音的滞留也会带来视听不同步的困扰。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
+&lt;h2 style=&quot;color: #444; margin: 16px 0;&quot;&gt;📰 Marko Denic &lt;span style=&quot;color: #888; font-size: 0.8em; font-weight: normal;&quot;&gt;(1 article)&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://markodenic.com/git-unfinished-merge/&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;Fix “Exiting Because of Unfinished Merge” in Git&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 解决Git未完成合并报错的方法&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文介绍了在Git中遇到“Exiting Because of Unfinished Merge”错误时的解决方法。作者通过清晰的步骤指导读者如何使用git status诊断问题，并提供了完成合并（保留修改）或中止合并（回到原状）两种选择，同时指出了避免使用危险命令的注意事项。文章结构清晰，实用性强，适合开发者快速排查和解决Git合并冲突问题。&lt;/p&gt;
+&lt;details style=&quot;margin: 8px 0;&quot;&gt;
+&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (7 sections)&lt;/summary&gt;
+&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;文章介绍了Git中“Exiting Because of Unfinished Merge”错误的原因，并提供了查看当前状态以及完成或中止合并的两种核心解决方案。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;详细说明了错误发生的原因：当git merge或git pull遇到冲突时会中断并留下MERGE_HEAD文件，导致后续操作被阻止。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;第一步是运行git status来确认当前是冲突已解决但未提交，还是仍有未合并的文件路径需要处理。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;选项一是完成合并，通过手动解决冲突或使用--theirs选择某一方文件，然后执行git add和git commit来保存工作成果。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;选项二是使用git merge --abort中止合并，放弃当前的冲突修改，将分支恢复到合并之前的状态。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;指出了处理该错误时应避免的误区，例如不要盲目使用git reset --hard或手动删除MERGE_HEAD文件以免丢失数据。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;常见问题部分解答了关于MERGE_HEAD的含义、--abort是否会删除已有提交以及VS Code中相关报错的疑问。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
+&lt;h2 style=&quot;color: #444; margin: 16px 0;&quot;&gt;📰 Terence Eden’s Blog &lt;span style=&quot;color: #888; font-size: 0.8em; font-weight: normal;&quot;&gt;(1 article)&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;The Internet of Letterboxes - ZG-102ZM review ★★★☆☆&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 评测3英镑的超便宜Zigbee振动传感器&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文评测了一款售价仅约3英镑的超便宜Zigbee振动传感器Hobeian ZG-102ZM。作者详细介绍了其外观设计、使用AAA电池供电、通过附带的卡针轻松接入HomeAssistant的过程，以及安装在信箱上的实际体验。作者指出了该设备的一些缺点，如设备ID冲突、缺乏具体的倾斜度检测、仅有二进制的振动警报而非强度感知，以及需要使用干电池而非USB-C充电。尽管在灵敏度调节上遇到了一些小麻烦，比如大卡车路过或关门会误触发，但总体而言作者对这款高性价比的智能家居配件给予了三星的评价。&lt;/p&gt;
+&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
+&lt;h2 style=&quot;color: #444; margin: 16px 0;&quot;&gt;📰 What&amp;#039;s new &lt;span style=&quot;color: #888; font-size: 0.8em; font-weight: normal;&quot;&gt;(1 article)&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;Who owns the embedding of your mathematics?&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 数学家应警惕AI对认知的捕获，并通过数据保护法夺回对话嵌入数据。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文探讨了随着AI在数学研究中的深入应用，硅谷科技公司正通过嵌入数据捕获和塑造数学家的认知。作者结合自身从数论学者转型为数据保护者的经历，以及优步司机通过数据权益对抗算法剥削的案例，指出数学家应当利用GDPR等法律武器，索取属于自己的AI对话嵌入数据。文章风格兼具哲学反思与行动倡议，呼吁数学界警惕平台对个人认知资本的控制，捍卫数据自主权。&lt;/p&gt;
+&lt;details style=&quot;margin: 8px 0;&quot;&gt;
+&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (8 sections)&lt;/summary&gt;
+&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;本文由Paul-Olivier Dehaye撰写，探讨了硅谷AI平台如何通过分析和存储用户的嵌入数据来塑造甚至替代人类的认知。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;文章回顾了作者从数论学者转变为数据保护活动家的历程，指出数据权和算法逆向工程的重要性。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;通过Levent Alpöge借助Claude证明黎曼猜想的案例，说明现代数学研究正严重依赖AI的辅助。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;指出数学研究不仅是证明定理，更是对推理过程本身的管理，需要像arXiv这样的公开平台来获取原始推理材料。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;数学家与AI的对话已成为平台的原始材料，平台内部的嵌入数据映射了用户的认知过程。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;作者类比优步司机利用数据保护法对抗算法剥削的案例，呼吁数学家也应行使数据获取权。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;作者分享了自己向OpenAI发送数据访问请求的经历，指出科技巨头常常忽视或逃避合规披露。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;根据GDPR第15条等国际法规，用户有权要求公司提供其持有的所有个人数据，包括嵌入值。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
+&lt;h2 style=&quot;color: #444; margin: 16px 0;&quot;&gt;📰 dbushell.com (all feeds) &lt;span style=&quot;color: #888; font-size: 0.8em; font-weight: normal;&quot;&gt;(1 article)&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://dbushell.com/notes/2026-12-03T06:42Z/&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;https://dbushell.com/notes/2026-12-03T06:42Z/&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 Advent of Code第三天挑战：利用Map lookups解决2D grids问题。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文记录了作者参与Advent of Code第三天挑战的经历与心得。作者指出2D grids再度出现并对性能优化提出了要求，通过采用Map lookups代替传统的嵌套数组来解析X/Y数据，成功通过了包含复杂rotation逻辑的挑战。文章风格轻松直接，反映出作者在解题过程中的思考以及对进一步优化的探索。&lt;/p&gt;
+&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
+&lt;h2 style=&quot;color: #444; margin: 16px 0;&quot;&gt;📰 サイバーコネクトツー公式webサイト &lt;span style=&quot;color: #888; font-size: 0.8em; font-weight: normal;&quot;&gt;(1 article)&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://note.com/cc2pr/n/ne0436a2218f9?sub_rt=share_pb&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;【30周年】お祝いの色紙が届いています　ご報告と御礼 Part 10&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 CC2の30周年を祝う業界関係者からの豪華な色紙を紹介する第10弾。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;サイバーコネクトツーの30周年を記念して業界関係者から寄せられたお祝いの色紙やイラストを、広報担当のおぐっしーが紹介するブログ記事の第10弾です。神風動画、ZENZO、かっぴー、樹下次郎、大平晋也といった著名なクリエイターや企業からの豪華な色紙を一枚ずつ丁寧に紹介し、それぞれの作品やイベントの思い出を交えながら感謝の意を伝えています。明るく親しみやすい文体で、社内の温かい雰囲気とつながりの大切さを強調する構成になっています。&lt;/p&gt;
+&lt;details style=&quot;margin: 8px 0;&quot;&gt;
+&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (7 sections)&lt;/summary&gt;
+&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;サイバーコネクトツー福岡本社の宣伝広報課おぐっしーが、30周年を迎えた同社に業界関係者から寄せられたお祝いの色紙とメッセージを紹介する記事の第10弾を届ける。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;有限会社神風動画から、マチ★アソビのイベントを彷彿とさせる熱気あふれるお祝い色紙が寄せられた。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;漫画家のZENZO先生から、『ネコたん！～猫町怪異奇譚～』と『Solatorobo それからCODAへ』のキャラクターが一緒に描かれた華やかな色紙が贈られた。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;漫画家・原作者のかっぴー先生から、『左ききのエレン』の主人公を描いた遊び心あふれるお祝い色紙が届いた。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;樹下次郎先生から、『カラッキシ！』のキャラクターたちが勢ぞろいした賑やかなお祝い色紙が寄せられた。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;アニメーターの大平晋也様から、6枚の色紙をつなげた迫力満点の豪華な大作イラストが贈られた。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;お祝いを寄せた業界関係者への感謝を述べるとともに、今後も届いたメッセージや色紙を社内で大切に飾りつつ紹介していく旨を伝えている。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
+&lt;h2 style=&quot;color: #444; margin: 16px 0;&quot;&gt;📰 土豆不好吃 &lt;span style=&quot;color: #888; font-size: 0.8em; font-weight: normal;&quot;&gt;(1 article)&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://dmesg.app/pulsedmedia-seedbox.html&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;当所有人都在搞云原生，芬兰人选择了 useradd —— Pulsed Media Seedbox 另类测评&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 体验Pulsed Media高性价比2TB Seedbox的评测与折腾记录。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文介绍了作者购买Pulsed Media 2TB大盘鸡（Seedbox）的完整体验与评测。文章以寻找冷备份方案为起因，详细分析了该服务的价格、配置、功能、系统架构及运营模式。作者以轻松幽默的笔触，指出其本质是通过Linux多用户机制实现的廉价共享服务器，具备极高的性价比与功能丰富度，同时也客观指出了I/O延迟高与隔离性不足等缺点。整体行文风格务实且带有极客色彩。&lt;/p&gt;
+&lt;details style=&quot;margin: 8px 0;&quot;&gt;
+&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (7 sections)&lt;/summary&gt;
+&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;作者因备份问题寻找廉价的大容量服务器用于冷备份，经调研发现了HostBrr和Pulsed Media两个性价比极高的商家。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;作者入手了Pulsed Media的2TB套餐，三年付仅需69.69欧元，并对其实际的硬件配置和性能进行了测试。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;该服务提供了SSH、Rootless Docker、管理面板、WebDAV以及AI Agent等丰富功能，极具实用性。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;通过系统检测发现，该服务并非使用传统的虚拟化技术，而是直接运行在Bare Metal上的Debian系统，通过useradd和多用户隔离机制实现资源管理。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;Pulsed Media采用开源的PMSS项目进行自动化运维，甚至连端口都是全开放的，本质上是一台附赠2TB硬盘的廉价Linux服务器。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;服务商拥有自有机房、自有硬件和网络，利用北欧环境降低成本，虽然存在I/O延迟高和安全隔离不足等缺点，但性价比极高。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;作者最终打算将该服务器用于异地加密备份，并对其长期稳定性保持观察和期待。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
+&lt;h2 style=&quot;color: #444; margin: 16px 0;&quot;&gt;📰 少数派 &lt;span style=&quot;color: #888; font-size: 0.8em; font-weight: normal;&quot;&gt;(3 articles)&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://sspai.com/post/119984&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 2026年App Store Awards揭晓，生态繁荣与开发者创新并进。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文全面盘点了2026年App Store Awards年度应用大奖的获奖名单，结合相关经济报告分析了App Store生态系统在全球及中国大陆市场的亮眼表现。文章通过详实的数据与深度访谈，展示了众多国内外开发者在应用与游戏领域的创新成果，并介绍了Apple通过孵化器等举措对开发者提供的持续支持，展现了应用市场生态的蓬勃发展。&lt;/p&gt;
+&lt;details style=&quot;margin: 8px 0;&quot;&gt;
+&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (5 sections)&lt;/summary&gt;
+&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;文章介绍了2026年App Store Awards年度应用大奖的揭晓情况，公布了涵盖各平台及文化影响力奖项的全球获奖名单。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;报告显示2025年全球及中国大陆App Store生态系统均实现了显著的经济增长，同时Apple应用孵化器等项目持续赋能开发者。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;文章盘点了今年获奖及入围的众多国内外知名应用与游戏，并回顾了它们的发展历程和技术创新。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;作者通过与部分获奖开发者（如(Not Boring) Camera和Mockup的创作者）的访谈，分享了这些app背后的设计理念与幕后故事。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;文章在结语中向所有获奖团队表达了祝贺，并回顾了App Store与开发者共同成就的生态繁荣。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://sspai.com/post/119988&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;新玩意 257｜少数派的编辑们最近买了啥？&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 少数派编辑分享最新购入的几款创意数码好物。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文是少数派编辑部的新玩意栏目，几位编辑分别分享了他们最近购买或体验的新奇产品。PlatyHsu 介绍了注重外观与家居融合的创维 A10H 艺术电视；怡宝分享了主打高完成度与百搭音质的 FiiO OAK NANO 耳机及蓝牙耳挂；老麦则探讨了巫牌造境白声机及其背后的场景消费逻辑。文章通过真实的使用体验，展示了这些产品在设计、功能和生活场景中的应用，为读者提供了客观的参考价值。&lt;/p&gt;
+&lt;details style=&quot;margin: 8px 0;&quot;&gt;
+&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (6 sections)&lt;/summary&gt;
+&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;少数派编辑部介绍了名为《新玩意》的栏目，旨在通过成员们的真实体验分享各种新奇产品。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;编辑 PlatyHsu 分享了购买创维 A10H 艺术电视的经历，看重其外观设计和点缀家居的效果。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;创维 A10H 电视拥有简洁的机身线条和磁吸木纹边框，虽然系统自带广告，但整体表现符合预期。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;编辑怡宝分享了 FiiO OAK NANO 耳机及 UTWS 17 蓝牙耳挂的试听体验，认为其外观硬朗但声音风格温和。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;FiiO OAK NANO 配件丰富且音质均衡偏中近场，非常适合喜欢抒情流行乐的人群。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;编辑老麦分享了巫牌造境白声机的使用体验，探讨了独立硬件设备在对抗 All in one 时代时的独特价值。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://sspai.com/post/119957&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;Oura Ring 5 体验：一枚替代不了手表的戒指&lt;/a&gt;&lt;/h3&gt;
+&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 Oura Ring 5体验：一枚低存在感但无法替代手表的健康指环。&lt;/p&gt;
+&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文作者分享了使用智能戒指 Oura Ring 5 三个多月的真实体验，探讨了其在睡眠追踪、运动记录及压力管理等方面的优缺点，并将其与 Apple Watch 进行了对比。作者认为，Oura Ring 凭借无屏幕的低存在感和出色的夜间恢复算法，成为了解身体状态的得力助手，但仍无法完全取代手表在即时通知和运动功能上的短板。文章最后指出，可穿戴设备仅能忠实记录身体状态，真正决定生活走向的依然是用户自身。&lt;/p&gt;
+&lt;details style=&quot;margin: 8px 0;&quot;&gt;
+&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (5 sections)&lt;/summary&gt;
+&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;作者长期跟踪健康情况，因生活节奏变化决定入手Oura Ring 5以更好地了解和控制生活。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;文章详细介绍了Oura Ring的购买渠道、价格、sizing kit的试戴重要性以及选色和订阅费用。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;作者分享了Oura Ring 5在睡眠、运动和压力管理等方面的实际使用体验与局限性。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;对比指出Apple Watch在即时提醒、运动场景及生态联动上拥有Oura Ring无法取代的优势。&lt;/li&gt;
+&lt;li style=&quot;margin: 4px 0;&quot;&gt;总结了Oura Ring的市场地位与选购建议，强调设备只是记录工具，真正决定生活走向的是使用者自身。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
+&lt;p style=&quot;color: #888; font-size: 0.9em; text-align: center;&quot;&gt;Generated by AFO Feed Digest&lt;/p&gt;
+&lt;/div&gt;</content>
+  </entry>
   <entry>
     <title>AFO AI Feed Digest - December 1, 2026</title>
     <link href="https://github.com/tenki/afo" rel="alternate"/>
@@ -333,108 +561,6 @@
 &lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://sspai.com/post/119686&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限&lt;/a&gt;&lt;/h3&gt;
 &lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 GTA VI headlines this month&amp;#039;s gaming releases with dual protagonists and groundbreaking open-world realism featuring meticulous survival mechanics.&lt;/p&gt;
 &lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;This article&amp;#039;s &amp;quot;What to Play This Month&amp;quot; column highlights major gaming releases across platforms, featuring in-depth commentary on blockbuster titles such as *Grand Theft Auto VI*. The review focuses heavily on *GTA VI*&amp;#039;s record-breaking launch, its dual-protagonist narrative inspired by *Bonnie and Clyde*, and its unprecedented leap in open-world realism. Notably, the game inherits and expands upon *Red Dead Redemption 2*&amp;#039;s meticulous mechanics by phasing out inventory &amp;quot;magic pockets,&amp;quot; introducing rigorous weapon-carrying constraints, and implementing complex tracking systems like dynamic wanted levels and criminal profiling.&lt;/p&gt;
-&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
-&lt;p style=&quot;color: #888; font-size: 0.9em; text-align: center;&quot;&gt;Generated by AFO Feed Digest&lt;/p&gt;
-&lt;/div&gt;</content>
-  </entry>
-  <entry>
-    <title>AFO AI Feed Digest - November 22, 2026</title>
-    <link href="https://github.com/tenki/afo" rel="alternate"/>
-    <id>daily-digest-2026-11-22</id>
-    <updated>2026-11-22T00:08:34.926Z</updated>
-    <published>2026-11-22T00:08:34.926Z</published>
-    <author>
-      <name>AFO Feed Digest</name>
-    </author>
-    <summary>2 articles from 2 feeds</summary>
-    <content type="html">&lt;div style=&quot;font-family: -apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px;&quot;&gt;
-&lt;h1 style=&quot;border-bottom: 2px solid #333; padding-bottom: 10px; color: #222;&quot;&gt;📰 Daily Digest - November 22, 2026&lt;/h1&gt;
-
-&lt;div style=&quot;margin-bottom: 20px; padding: 15px; background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ec 100%); border-radius: 8px;&quot;&gt;
-  &lt;h2 style=&quot;margin: 0 0 10px 0; color: #333; font-size: 1.1em;&quot;&gt;📊 2026 Progress&lt;/h2&gt;
-  &lt;div style=&quot;text-align: center;&quot;&gt;
-  &lt;!-- SVG Progress Bar --&gt;
-  &lt;div style=&quot;margin: 10px 0;&quot;&gt;
-    &lt;svg width=&quot;100%&quot; height=&quot;28&quot; viewBox=&quot;0 0 400 28&quot; style=&quot;max-width: 400px;&quot;&gt;
-  &lt;!-- Background --&gt;
-  &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;400&quot; height=&quot;28&quot; rx=&quot;12&quot; ry=&quot;12&quot; fill=&quot;#e8eaed&quot; /&gt;
-  
-  &lt;!-- Progress fill --&gt;
-  &lt;rect x=&quot;0&quot; y=&quot;0&quot; width=&quot;357.26027397260276&quot; height=&quot;28&quot; rx=&quot;12&quot; ry=&quot;12&quot; fill=&quot;#ea4335&quot; /&gt;
-  
-  &lt;!-- Percentage text (centered) --&gt;
-  
-  &lt;text x=&quot;200&quot; y=&quot;15&quot; text-anchor=&quot;middle&quot; dominant-baseline=&quot;middle&quot; 
-        font-family=&quot;-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Roboto, sans-serif&quot; 
-        font-size=&quot;12&quot; font-weight=&quot;bold&quot; fill=&quot;#fff&quot;&gt;
-    89.3%
-  &lt;/text&gt;
-&lt;/svg&gt;
-  &lt;/div&gt;
-  
-  &lt;!-- Stats --&gt;
-  &lt;div style=&quot;display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px; margin-top: 15px;&quot;&gt;
-    &lt;div style=&quot;text-align: center;&quot;&gt;
-      &lt;div style=&quot;font-size: 1.5em; font-weight: bold; color: #333;&quot;&gt;326&lt;/div&gt;
-      &lt;div style=&quot;font-size: 0.8em; color: #666;&quot;&gt;Day of 2026&lt;/div&gt;
-    &lt;/div&gt;
-    &lt;div style=&quot;text-align: center;&quot;&gt;
-      &lt;div style=&quot;font-size: 1.5em; font-weight: bold; color: #333;&quot;&gt;39&lt;/div&gt;
-      &lt;div style=&quot;font-size: 0.8em; color: #666;&quot;&gt;Days Left&lt;/div&gt;
-    &lt;/div&gt;
-    &lt;div style=&quot;text-align: center;&quot;&gt;
-      &lt;div style=&quot;font-size: 1.5em; font-weight: bold; color: #333;&quot;&gt;Q4&lt;/div&gt;
-      &lt;div style=&quot;font-size: 0.8em; color: #666;&quot;&gt;Quarter&lt;/div&gt;
-    &lt;/div&gt;
-    &lt;div style=&quot;text-align: center;&quot;&gt;
-      &lt;div style=&quot;font-size: 1.5em; font-weight: bold; color: #333;&quot;&gt;46&lt;/div&gt;
-      &lt;div style=&quot;font-size: 0.8em; color: #666;&quot;&gt;Weeks Passed&lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-  
-  &lt;!-- Text fallback (hidden by default, shown if SVG fails) --&gt;
-  &lt;noscript&gt;
-    &lt;pre style=&quot;font-family: monospace; margin: 10px 0;&quot;&gt;███████████████████████████░░░ 89.3%&lt;/pre&gt;
-  &lt;/noscript&gt;
-&lt;/div&gt;
-&lt;/div&gt;
-&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
-&lt;p style=&quot;color: #666; margin-bottom: 20px;&quot;&gt;Found &lt;strong&gt;2&lt;/strong&gt; articles from &lt;strong&gt;2&lt;/strong&gt; feeds&lt;/p&gt;
-&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
-&lt;h2 style=&quot;color: #444; margin: 16px 0;&quot;&gt;📰 Marko Denic &lt;span style=&quot;color: #888; font-size: 0.8em; font-weight: normal;&quot;&gt;(1 article)&lt;/span&gt;&lt;/h2&gt;
-&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://markodenic.com/what-is-yaml/&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;What Is YAML? The .yml File Format Explained&lt;/a&gt;&lt;/h3&gt;
-&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 YAML语法基础、常见陷阱与最佳实践指南。&lt;/p&gt;
-&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文详细介绍了YAML配置文件的基础语法、高级特性以及常见陷阱。作者通过对比YAML与JSON的异同，指出了YAML在类型自动推断上可能引发的“挪威问题”，并给出了加引号等最佳实践建议。文章语言清晰实用，结构严谨，适合开发者深入理解和正确使用YAML格式。&lt;/p&gt;
-&lt;details style=&quot;margin: 8px 0;&quot;&gt;
-&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (12 sections)&lt;/summary&gt;
-&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;YAML是一种用于配置和数据的纯文本格式，通过缩进代替括号，广泛应用于GitHub Actions、Docker Compose和Kubernetes中。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;YAML文件由映射、列表和标量组成，使用空格进行嵌套，禁止使用制表符。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;管道符和大于号分别用于保留或折叠多行字符串，通过特定符号可以去除尾随换行符。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;锚点和别名机制允许复用数据块，合并键常用于Docker Compose中共享设置。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;YAML会根据版本对未加引号的值进行类型猜测，不同版本解析结果可能存在差异。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;为避免类型猜测带来的问题，建议对容易被误判的字符串值添加引号。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;冒号后带空格或井号带空格在值中时需要加引号转义，以防语法解析错误。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;YAML被设计为JSON的超集，支持注释且可读性更好，适用于人工编辑的配置文件。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;通过将YAML转换为JSON可以检查解析结果，使用安全的加载方式能防止安全隐患。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;.yml和.yaml扩展名没有内容上的区别，可根据项目规范一致使用。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;YAML广泛应用于CI/CD工作流、容器编排和静态站点生成器等场景中。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;FAQ部分解答了关于YAML定义、与JSON对比、缩进规则、Norway问题及空格要求的常见疑问。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/details&gt;
-&lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
-&lt;h2 style=&quot;color: #444; margin: 16px 0;&quot;&gt;📰 Terence Eden’s Blog &lt;span style=&quot;color: #888; font-size: 0.8em; font-weight: normal;&quot;&gt;(1 article)&lt;/span&gt;&lt;/h2&gt;
-&lt;h3 style=&quot;margin: 16px 0 8px 0; color: #333;&quot;&gt;▸ &lt;a href=&quot;https://shkspr.mobi/blog/2026/11/relicensing-to-cc-by-sa-and-making-it-visible-in-schema-metadata/&quot; style=&quot;color: #0066cc; text-decoration: none;&quot;&gt;Relicensing to CC BY-SA and making it visible in Schema metadata&lt;/a&gt;&lt;/h3&gt;
-&lt;p style=&quot;margin: 4px 0; font-weight: bold; color: #555;&quot;&gt;💡 通过Schema.org metadata为博客精准标注机器可读的版权许可。&lt;/p&gt;
-&lt;p style=&quot;margin: 8px 0; color: #444; line-height: 1.6;&quot;&gt;本文探讨了如何在博客文章中清晰标注版权许可信息，以便于人类和机器识别。作者首先介绍了通过HTML的rel属性在页面metadata中放置版权链接的方法；随后深入讲解了如何利用Schema.org metadata提供更具体的结构化数据，详细展示了包含作者、版权所有者及license等信息的代码示例。这种方法能让机器准确理解版权归属，支持同一页面不同部分采用不同许可。文章风格实用且具技术指导性，作者最后宣布其博客已采用CC BY-SA授权。&lt;/p&gt;
-&lt;details style=&quot;margin: 8px 0;&quot;&gt;
-&lt;summary style=&quot;cursor: pointer; color: #666;&quot;&gt;📝 关键要点 (3 sections)&lt;/summary&gt;
-&lt;ul style=&quot;margin: 8px 0; padding-left: 20px; color: #555;&quot;&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;作者探讨了如何清晰标明博客文章使用的版权许可，指出在AI时代为人类和机器明确版权信息依然有价值，最基础的方法是在页面元数据中使用rel属性指向版权URL。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;为了提供更具体的版权信息，作者建议使用Schema.org metadata，并给出了一个最小可行性示例，通过HTML标签明确网页结构、博客文章、作者及版权所有者。&lt;/li&gt;
-&lt;li style=&quot;margin: 4px 0;&quot;&gt;这种结构化的标记不仅包含人眼可见的图像和文字，还能让机器准确识别，甚至允许对同一页面的不同部分指派不同的版权或许可协议，同时作者宣布自己的博客现已采用CC BY-SA授权。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/details&gt;
 &lt;hr style=&quot;border: none; border-top: 2px solid #ddd; margin: 24px 0;&quot; /&gt;
 &lt;p style=&quot;color: #888; font-size: 0.9em; text-align: center;&quot;&gt;Generated by AFO Feed Digest&lt;/p&gt;
 &lt;/div&gt;</content>
